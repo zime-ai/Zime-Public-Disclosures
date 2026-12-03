@@ -4,7 +4,7 @@ title: "Zime Launches Harness Packs So Reps Adopt the CRO's Strategy Inside Clau
 summary: "Zime Harness Packs install the Zime Enterprise Sales Harness into Claude and ChatGPT, so reps adopt the CRO's strategy in the AI workspace they already use, and Zime counts which reps ran it in live deals. No new platform required."
 artifact_type: disclosure
 subtype: product
-status: under_review
+status: published
 visibility: public
 version: "0.1"
 principles_version: "Eight Principles of Generative Trust, Proposed v0.1"
@@ -74,7 +74,7 @@ related_entities:
 ai_assistance:
   used: true
   roles: [structure, drafting_assistance, formatting, validation_assistance]
-  human_review: required
+  human_review: completed
 structured_data_type: NewsArticle
 ---
 

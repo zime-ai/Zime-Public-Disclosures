@@ -3,7 +3,7 @@ id: "ZIME-REF-2026-003"
 title: "Fact Sheet: Zime Launches Harness Packs So Reps Adopt the CRO's Strategy Inside Claude and ChatGPT"
 summary: "Key facts for the December 3, 2026 Zime disclosure launching Zime Harness Packs, which install the Enterprise Sales Harness into Claude and ChatGPT so reps adopt the CRO's strategy where they already work: what was announced, for whom, the claims made and where each can be checked."
 artifact_type: reference
-status: under_review
+status: published
 visibility: public
 version: "0.1"
 declaring_party:
@@ -27,7 +27,7 @@ related_entities:
 ai_assistance:
   used: true
   roles: [extraction, structure, formatting]
-  human_review: required
+  human_review: completed
 structured_data_type: Article
 ---
 

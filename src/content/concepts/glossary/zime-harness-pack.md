@@ -4,7 +4,7 @@ title: "Zime Harness Pack"
 summary: "An installable package of sales skills plus the Zime MCP connector that brings the Zime Enterprise Sales Harness into Claude or ChatGPT."
 artifact_type: concept
 concept_type: glossary
-status: under_review
+status: published
 visibility: public
 version: "0.1"
 declaring_party:

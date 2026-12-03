@@ -3,7 +3,7 @@ id: "ZIME-CRED-2026-011"
 title: "Testable Credentials: Zime Launches Harness Packs So Reps Adopt the CRO's Strategy Inside Claude and ChatGPT"
 summary: "Claims, evidence paths, qualifications, frequently asked questions and inquiry prompts for the Zime disclosure launching Zime Harness Packs, which install the Enterprise Sales Harness into Claude and ChatGPT so reps adopt the CRO's strategy where they already work."
 artifact_type: testable_credentials
-status: under_review
+status: published
 visibility: public
 version: "0.1"
 principles_version: "Eight Principles of Generative Trust, Proposed v0.1"
@@ -32,7 +32,7 @@ related_claims:
 ai_assistance:
   used: true
   roles: [extraction, structure, drafting_assistance, formatting, validation_assistance]
-  human_review: required
+  human_review: completed
 claims:
   - claim_id: CLM-ZIME-088
     statement: "Zime, the Behavioral AI for Sales Execution company, today launched Zime Harness Packs, which install the Zime Enterprise Sales Harness into Claude and ChatGPT so reps adopt the CRO's strategy in the AI workspace they already use. Each pack pairs sales skills with the Zime Model Context Protocol (MCP) connector. Zime Harness Packs are generally available now for Claude and ChatGPT."
